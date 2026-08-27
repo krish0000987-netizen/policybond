@@ -11,14 +11,17 @@
 }
 
 * { scroll-behavior: smooth; }
-html { scrollbar-gutter: stable; }
+html { scrollbar-gutter: stable; overflow-x: hidden; }
 
 body {
   background: #fff;
   color: var(--ink);
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
+
+img { max-width: 100%; }
 
 /* glass + premium shadows */
 .glass { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
@@ -28,17 +31,13 @@ body {
 /* ken burns */
 @keyframes kenburns {
   0% { transform: scale(1); }
-  100% { transform: scale(1.08); }
+  100% { transform: scale(1.06); }
 }
 .kenburns { animation: kenburns 6s ease-in-out forwards; }
-
-/* fade up */
-@keyframes fadeUp {
-  from { opacity:0; transform: translateY(16px); }
-  to { opacity:1; transform: translateY(0); }
-}
-.fadeUp { animation: fadeUp .7s ease both; }
 
 /* hide scrollbar but keep scroll */
 .no-scrollbar::-webkit-scrollbar { display:none; }
 .no-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
+
+/* ensure tap targets */
+button, a { -webkit-tap-highlight-color: transparent; }
