@@ -48,12 +48,12 @@ export default function Header() {
           </div>
         </div>
 
-        <div className="max-w-[1280px] mx-auto px-4 lg:px-6 flex items-center justify-between h-[68px] lg:h-[72px]">
-          <Link href="/" className="flex items-center gap-3">
-            <img src="/logo.png" alt="PolicyBond Logo" className="h-[42px] lg:h-[48px] w-auto object-contain" />
-            <div className="hidden sm:block leading-none">
-              <div className="font-extrabold tracking-[0.12em] text-[17px] text-[#0B1D3A]" style={{fontFamily:"var(--font-manrope)"}}>POLICYBOND</div>
-              <div className="text-[11px] tracking-[0.18em] text-slate-500 font-medium -mt-[2px]">Insurance Marketing Pvt. Ltd.</div>
+        <div className="max-w-[1280px] mx-auto px-3 sm:px-4 lg:px-6 flex items-center justify-between h-[60px] sm:h-[68px] lg:h-[72px] gap-2">
+          <Link href="/" className="flex items-center gap-2 sm:gap-3 min-w-0">
+            <img src="/logo.png" alt="PolicyBond Logo" className="h-[34px] sm:h-[42px] lg:h-[48px] w-auto object-contain shrink-0" />
+            <div className="leading-none min-w-0">
+              <div className="font-extrabold tracking-[0.12em] text-[14px] sm:text-[17px] text-[#0B1D3A] whitespace-nowrap" style={{fontFamily:"var(--font-manrope)"}}>POLICYBOND</div>
+              <div className="text-[8px] sm:text-[11px] tracking-[0.14em] sm:tracking-[0.18em] text-slate-500 font-medium -mt-[1px] sm:-mt-[2px] whitespace-nowrap">Insurance Marketing Pvt. Ltd.</div>
             </div>
           </Link>
 
@@ -92,7 +92,7 @@ export default function Header() {
           </div>
 
           {/* mobile */}
-          <div className="flex lg:hidden items-center gap-2">
+          <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
             <a href="tel:+919820039882" className="w-9 h-9 rounded-full bg-[#0B1D3A] text-white grid place-items-center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.7 19.7 0 0 1 3 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7l.4 3a2 2 0 0 1-.6 1.7l-1.5 1.5a16 16 0 0 0 6 6l1.5-1.5a2 2 0 0 1 1.7-.6l3 .4A2 2 0 0 1 22 16.9z"/></svg></a>
             <button onClick={()=>setOpen(!open)} className="w-9 h-9 rounded-full border border-slate-200 grid place-items-center">
               {open ? <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M18 6L6 18M6 6l12 12"/></svg> :
