@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0B1D3A;
+  --navy2: #112B56;
+  --royal: #1E3A8A;
+  --gold: #C5A15B;
+  --gold2: #D4B878;
+  --ink: #0F172A;
+  --muted: #64748B;
+}
+
+* { scroll-behavior: smooth; }
+html { scrollbar-gutter: stable; }
+
+body {
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* glass + premium shadows */
+.glass { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.shadow-premium { box-shadow: 0 8px 30px rgba(11,29,58,0.08), 0 2px 8px rgba(11,29,58,0.06); }
+.shadow-premium-hover:hover { box-shadow: 0 16px 40px rgba(11,29,58,0.12), 0 4px 16px rgba(11,29,58,0.08); }
+
+/* ken burns */
+@keyframes kenburns {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+.kenburns { animation: kenburns 6s ease-in-out forwards; }
+
+/* fade up */
+@keyframes fadeUp {
+  from { opacity:0; transform: translateY(16px); }
+  to { opacity:1; transform: translateY(0); }
+}
+.fadeUp { animation: fadeUp .7s ease both; }
+
+/* hide scrollbar but keep scroll */
+.no-scrollbar::-webkit-scrollbar { display:none; }
+.no-scrollbar { -ms-overflow-style:none; scrollbar-width:none; }
