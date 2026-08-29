@@ -1,4 +1,5 @@
 import { PageHero, CTASection, SectionTitle } from "@/components/UI";
+import InquiryForm from "@/components/InquiryForm";
 import Link from "next/link";
 export const metadata={title:"Motor Insurance | PolicyBond"};
 export default function Page(){
@@ -17,6 +18,15 @@ export default function Page(){
         <div><div className="font-semibold text-[#0B1D3A]">Don’t Let Your Policy Renewal Become an Afterthought</div><p className="text-[13.5px] text-slate-600 mt-1">Get reminders and guidance to renew on time.</p></div>
         <Link href="/contact" className="bg-[#0B1D3A] text-white rounded-full px-6 py-2.5 text-[13px] font-semibold shrink-0">Get Renewal Assistance</Link>
       </div>
+    </div></section>
+    <section className="bg-white py-10 sm:py-14 border-t border-slate-100"><div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
+      <div className="lg:sticky lg:top-[88px]">
+        <SectionTitle kicker="INQUIRE" title="Request Motor Insurance Guidance on WhatsApp" desc="Car or two-wheeler, renewal or new policy — send details on WhatsApp and get renewal assistance instantly." />
+        <ul className="mt-6 space-y-3">
+          {["Comprehensive vs third-party comparison","Own damage & add-on options","Renewal reminders & on-time renewal","Claims process support"].map(t=> <li key={t} className="flex gap-3 text-[14px] text-slate-700"><span className="w-6 h-6 rounded-full bg-[#0B1D3A] text-white grid place-items-center text-[11px] shrink-0 mt-0.5">✓</span>{t}</li>)}
+        </ul>
+      </div>
+      <InquiryForm defaultProduct="Motor Insurance" source="Motor Insurance Page" />
     </div></section>
     <CTASection/>
   </>;

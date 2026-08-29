@@ -41,3 +41,9 @@ img { max-width: 100%; }
 
 /* ensure tap targets */
 button, a { -webkit-tap-highlight-color: transparent; }
+
+@keyframes slideUp {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.animate-slideUp { animation: slideUp 0.24s ease-out; }

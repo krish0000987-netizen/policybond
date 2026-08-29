@@ -1,4 +1,5 @@
 import { PageHero, CTASection, SectionTitle } from "@/components/UI";
+import InquiryForm from "@/components/InquiryForm";
 export const metadata={title:"Health Insurance | PolicyBond"};
 export default function Page(){
   return <>
@@ -20,6 +21,15 @@ export default function Page(){
           {["Sum insured","Waiting periods","Exclusions","Room-rent limits","Network hospitals","Renewal conditions","Claim process"].map(x=> <div key={x} className="flex gap-2"><span className="text-[#C5A15B]">•</span>{x}</div>)}
         </div>
       </div>
+    </div></section>
+    <section className="bg-white py-10 sm:py-14 border-t border-slate-100"><div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
+      <div className="lg:sticky lg:top-[88px]">
+        <SectionTitle kicker="INQUIRE" title="Request Health Insurance Guidance on WhatsApp" desc="Share your family size, existing cover & budget — inquiry goes straight to WhatsApp for quick assistance." />
+        <ul className="mt-6 space-y-3">
+          {["Compare sum insured, waiting periods & exclusions","Network hospitals & room-rent limits explained","Family / individual / senior cover options","Renewal & claim process guidance"].map(t=> <li key={t} className="flex gap-3 text-[14px] text-slate-700"><span className="w-6 h-6 rounded-full bg-[#0B1D3A] text-white grid place-items-center text-[11px] shrink-0 mt-0.5">✓</span>{t}</li>)}
+        </ul>
+      </div>
+      <InquiryForm defaultProduct="Health Insurance" source="Health Insurance Page" />
     </div></section>
     <CTASection/>
   </>;

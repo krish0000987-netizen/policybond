@@ -1,4 +1,5 @@
 import { PageHero, CTASection, SectionTitle } from "@/components/UI";
+import InquiryForm from "@/components/InquiryForm";
 export const metadata={title:"Claims Assistance | PolicyBond"};
 export default function Page(){
   return <>
@@ -22,6 +23,13 @@ export default function Page(){
         <div className="font-semibold text-[#0B1D3A]">Documents checklist (generic examples)</div>
         <div className="mt-3 flex flex-wrap gap-2">{["Policy details","Claim form","Identity documents","Bills","Medical documents","Repair estimates","Other documents requested by insurer"].map(x=> <span key={x} className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-[12.5px]">{x}</span>)}</div>
       </div>
+    </div></section>
+    <section className="bg-white py-10 sm:py-14 border-t border-slate-100"><div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
+      <div className="lg:sticky lg:top-[88px]">
+        <SectionTitle kicker="INQUIRE" title="Need Help with a Claim? WhatsApp Us" desc="Describe your claim situation — your inquiry opens directly in WhatsApp for step-by-step guidance on process & documents." />
+        <div className="mt-4 rounded-xl bg-red-50 border border-red-200 p-4 text-[12.5px] leading-5 text-red-700">Claims are subject to insurer&apos;s policy terms & assessment. PolicyBond does not guarantee claim approval/settlement — we assist with understanding the process.</div>
+      </div>
+      <InquiryForm defaultProduct="Claims Assistance" source="Claims Assistance Page" title="Claim Assistance Inquiry via WhatsApp" />
     </div></section>
     <CTASection/>
   </>;

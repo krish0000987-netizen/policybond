@@ -88,7 +88,7 @@ export default function Header() {
               <span className="w-7 h-7 rounded-full bg-[#0B1D3A] text-white grid place-items-center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.7 19.7 0 0 1 3 5.2 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.7l.4 3a2 2 0 0 1-.6 1.7l-1.5 1.5a16 16 0 0 0 6 6l1.5-1.5a2 2 0 0 1 1.7-.6l3 .4A2 2 0 0 1 22 16.9z"/></svg></span>
               +91 98200 39882
             </a>
-            <Link href="/contact" className="bg-[#0B1D3A] text-white text-[13.5px] font-semibold rounded-full px-6 py-2.5 hover:bg-[#112B56] transition shadow-[0_6px_18px_rgba(11,29,58,0.25)]">Get Expert Assistance</Link>
+            <button onClick={() => window.dispatchEvent(new CustomEvent("open-inquiry", { detail: { product: "General Inquiry", source: "Header CTA" } }))} className="bg-[#0B1D3A] text-white text-[13.5px] font-semibold rounded-full px-6 py-2.5 hover:bg-[#112B56] transition shadow-[0_6px_18px_rgba(11,29,58,0.25)]">Get Expert Assistance</button>
           </div>
 
           {/* mobile */}
@@ -123,7 +123,8 @@ export default function Header() {
                   <Link key={item.href} href={item.href} className="block py-3 text-[15px] font-medium text-slate-800 border-b border-slate-100">{item.label}</Link>
                 )
               ))}
-              <Link href="/contact" className="mt-4 block text-center bg-[#0B1D3A] text-white rounded-full py-3 font-semibold">Get Expert Assistance</Link>
+              <button onClick={() => window.dispatchEvent(new CustomEvent("open-inquiry", { detail: { product: "General Inquiry", source: "Header Mobile CTA" } }))} className="mt-4 block w-full text-center bg-[#25D366] text-white rounded-full py-3 font-semibold">Inquire on WhatsApp</button>
+              <Link href="/contact" className="block text-center bg-[#0B1D3A] text-white rounded-full py-3 font-semibold">Get Expert Assistance</Link>
               <a href="tel:+919820039882" className="block text-center border border-slate-200 rounded-full py-3 font-semibold text-[#0B1D3A]">Call +91 98200 39882</a>
             </div>
           </div>

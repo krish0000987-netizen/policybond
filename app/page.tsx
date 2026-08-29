@@ -1,6 +1,7 @@
 import Link from "next/link";
 import HeroSlider from "@/components/HeroSlider";
 import { SectionTitle, CTASection } from "@/components/UI";
+import InquiryForm from "@/components/InquiryForm";
 
 export default function Home() {
   return (
@@ -128,21 +129,42 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Advisory CTA */}
-      <section className="bg-[#F8FAFC] py-8 sm:py-10">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6">
-          <div className="rounded-[20px] sm:rounded-[24px] bg-[#0B1D3A] p-6 sm:p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative overflow-hidden">
-            <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 70% 30%, #C5A15B 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
-            <div className="relative w-full">
-              <h3 className="text-white text-[20px] sm:text-[24px] md:text-[28px] font-bold leading-tight" style={{ fontFamily: "var(--font-manrope)" }}>
-                Not Sure Which Insurance You Need?
-              </h3>
-              <p className="text-white/70 mt-2 text-[14px] sm:text-[14.5px]">Speak with our team and get guidance based on your priorities.</p>
+      {/* Advisory CTA + WhatsApp Inquiry Form */}
+      <section className="bg-[#F8FAFC] py-10 sm:py-14">
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.05fr_0.95fr] gap-8 items-start">
+          <div className="lg:sticky lg:top-[88px]">
+            <div className="rounded-[20px] sm:rounded-[24px] bg-[#0B1D3A] p-6 sm:p-8 md:p-10 relative overflow-hidden">
+              <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 70% 30%, #C5A15B 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
+              <div className="relative">
+                <div className="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-3 py-1.5 text-[11px] tracking-wide text-white/90">
+                  <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" /> Quick Response on WhatsApp
+                </div>
+                <h3 className="text-white text-[22px] sm:text-[26px] md:text-[30px] font-bold leading-tight mt-4" style={{ fontFamily: "var(--font-manrope)" }}>
+                  Not Sure Which Insurance You Need?
+                </h3>
+                <p className="text-white/70 mt-3 text-[14px] sm:text-[14.5px] leading-6">Speak with our team and get guidance based on your priorities. Your inquiry goes directly to WhatsApp — we reply shortly at +91 98200 39882.</p>
+                <div className="mt-6 flex flex-col sm:flex-row gap-3">
+                  <a href="https://wa.me/919820039882?text=Hello%20PolicyBond%2C%20I%20need%20guidance%20to%20choose%20the%20right%20insurance." target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white rounded-full px-6 py-3 text-[14px] font-semibold hover:bg-[#20bd5a] w-full sm:w-auto">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M19.05 4.94A9.9 9.9 0 0 0 12.04 2C6.59 2 2.18 6.41 2.18 11.86c0 1.74.45 3.43 1.31 4.93L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.45 0 9.86-4.41 9.86-9.86a9.8 9.8 0 0 0-2.86-6.99Z"/></svg>
+                    Chat on WhatsApp
+                  </a>
+                  <a href="tel:+919820039882" className="inline-flex items-center justify-center gap-2 bg-white text-[#0B1D3A] rounded-full px-6 py-3 text-[14px] font-semibold hover:bg-slate-100 w-full sm:w-auto">
+                    Call +91 98200 39882
+                  </a>
+                </div>
+                <p className="text-white/40 text-[11px] mt-3">Insurance subject to insurer terms & exclusions.</p>
+              </div>
             </div>
-            <Link href="/contact" className="relative bg-white text-[#0B1D3A] rounded-full px-7 py-3.5 text-[14px] font-semibold hover:bg-slate-100 shrink-0 w-full md:w-auto text-center">
-              Request a Consultation
-            </Link>
+            <div className="mt-6 hidden lg:grid grid-cols-2 gap-3">
+              {[
+                { t: "2-min inquiry", d: "Short form, instant WhatsApp" },
+                { t: "No spam", d: "Only insurance assistance" },
+                { t: "Expert callback", d: "Guidance by PolicyBond" },
+                { t: "Pan-India support", d: "Mumbai-based, India-wide" },
+              ].map(c=> <div key={c.t} className="rounded-2xl border border-slate-200 bg-white p-4"><div className="font-semibold text-[#0B1D3A] text-[13px]">{c.t}</div><div className="text-[12px] text-slate-500 mt-1">{c.d}</div></div>)}
+            </div>
           </div>
+          <InquiryForm source="Home Page - Advisory Section" title="Request a Consultation via WhatsApp" subtitle="Fill details — opens in WhatsApp to send directly to PolicyBond." />
         </div>
       </section>
 

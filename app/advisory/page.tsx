@@ -1,4 +1,5 @@
 import { PageHero, CTASection, SectionTitle } from "@/components/UI";
+import InquiryForm from "@/components/InquiryForm";
 import Link from "next/link";
 export const metadata={title:"Insurance Planning & Advisory | PolicyBond"};
 export default function Page(){
@@ -14,6 +15,15 @@ export default function Page(){
         <div className="rounded-2xl bg-amber-50 border border-amber-200 p-6"><div className="font-semibold text-[#0B1D3A]">Insurance Health Check</div><p className="text-[13.5px] text-slate-600 mt-2 leading-6">A structured review of current policies to spot overlaps, gaps and renewal timelines — with clear next steps.</p><Link href="/contact" className="inline-flex mt-4 bg-[#0B1D3A] text-white rounded-full px-6 py-2.5 text-[13px] font-semibold">Request Review</Link>
         <p className="text-[11px] text-slate-500 mt-3">PolicyBond does not act as insurer/broker/claims administrator unless appropriately authorised. We provide marketing and assistance.</p></div>
       </div>
+    </div></section>
+    <section className="bg-white py-10 sm:py-14 border-t border-slate-100"><div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
+      <div className="lg:sticky lg:top-[88px]">
+        <SectionTitle kicker="INQUIRE" title="Request an Insurance Review on WhatsApp" desc="Share your existing policies, family needs & goals — inquiry goes straight to WhatsApp for a structured review." />
+        <ul className="mt-6 space-y-3">
+          {["Spot overlaps, gaps & renewal timelines","Clear next steps explained","Compare suitable products","No obligation guidance"].map(t=> <li key={t} className="flex gap-3 text-[14px] text-slate-700"><span className="w-6 h-6 rounded-full bg-[#0B1D3A] text-white grid place-items-center text-[11px] shrink-0 mt-0.5">✓</span>{t}</li>)}
+        </ul>
+      </div>
+      <InquiryForm defaultProduct="Advisory / Review" source="Advisory Page" />
     </div></section>
     <CTASection/>
   </>;

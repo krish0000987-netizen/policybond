@@ -1,4 +1,5 @@
 import { PageHero, CTASection, SectionTitle } from "@/components/UI";
+import InquiryForm from "@/components/InquiryForm";
 export const metadata = { title: "Life Insurance | PolicyBond" };
 export default function Page(){
   return <>
@@ -26,6 +27,19 @@ export default function Page(){
         <div className="mt-3 flex flex-wrap gap-2">{["Coverage","Premium","Policy duration","Exclusions","Eligibility","Benefits","Terms and conditions"].map(x=> <span key={x} className="px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-[12.5px] text-slate-700">{x}</span>)}</div>
         <p className="text-[12px] text-slate-500 mt-3">Avoid expecting guaranteed returns — benefits depend on product type and insurer terms.</p>
       </div>
+    </div></section>
+    <section className="bg-white py-10 sm:py-14 border-t border-slate-100"><div className="max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
+      <div className="lg:sticky lg:top-[88px]">
+        <SectionTitle kicker="INQUIRE" title="Request Life Insurance Guidance on WhatsApp" desc="Tell us your family protection needs — your inquiry opens directly in WhatsApp for instant follow-up by PolicyBond." />
+        <ul className="mt-6 space-y-3">
+          {["Family cover & income protection review","Explain policy features & exclusions clearly","Compare suitable options from licensed insurers","Ongoing support after purchase"].map(t=> <li key={t} className="flex gap-3 text-[14px] text-slate-700"><span className="w-6 h-6 rounded-full bg-[#0B1D3A] text-white grid place-items-center text-[11px] shrink-0 mt-0.5">✓</span>{t}</li>)}
+        </ul>
+        <div className="mt-6 rounded-2xl bg-[#F8FAFC] border border-slate-200 p-4 flex items-center gap-3">
+          <span className="w-10 h-10 rounded-full bg-[#25D366] text-white grid place-items-center shrink-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M19.05 4.94A9.9 9.9 0 0 0 12.04 2C6.59 2 2.18 6.41 2.18 11.86c0 1.74.45 3.43 1.31 4.93L2 22l5.35-1.4a9.8 9.8 0 0 0 4.69 1.19h.01c5.45 0 9.86-4.41 9.86-9.86a9.8 9.8 0 0 0-2.86-6.99Z"/></svg></span>
+          <div className="text-sm"><div className="font-semibold text-[#0B1D3A]">Chat on WhatsApp</div><div className="text-slate-600 text-[13px]">Fastest way — we reply shortly at +91 98200 39882</div></div>
+        </div>
+      </div>
+      <InquiryForm defaultProduct="Life Insurance" source="Life Insurance Page" />
     </div></section>
     <CTASection/>
   </>;
